@@ -68,12 +68,6 @@ The analysis identifies:
 
 Additional statistical insights are calculated directly in the Python notebook.
 
-## 📁 Project Files
-- `Customer_Shopping_Cleaned.csv` – Cleaned dataset from Task 1.
-- `SWYNEX_Task2_Customer_Shopping_EDA.ipynb` – Complete Python EDA notebook.
-- `EDA_Summary.csv` – Summary of important analytical findings.
-- `README.md` – Project documentation.
-
 ## 🎓 Learning Outcomes
 Through this project, I gained practical experience in:
 - Exploratory Data Analysis using Python.
